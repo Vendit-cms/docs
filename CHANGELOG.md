@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-11-29
+- 한국어 채널 동기화와 상품 삭제 페이지에 영어판과 같은 위치로 한국어 그림 1장씩 추가, 레포에 남아 있던 원본 재사용 (ko/distributions/channel-sync.mdx, ko/inventory-rate/package-stay.mdx)
+
 ## 2026-11-28
 - 공개 이미지 49장의 개인정보와 타 업소 식별 정보(사람 이름, 이메일, 전화, 카드 끝자리, 예약 번호, 타 업소 이름·코드·주소, 헤더 계정 이니셜)를 단색 박스로 가린 -v2 새 파일로 교체하고 옛 파일과 같은 바이트 사본 59개 삭제, 참조는 이미지 줄만 교체 (images/*-v2.png, en/, ko/, IMAGES.md)
 - 한국어 릴리스 노트 2026-08-20 의 중복 Info 박스 삭제, 영어판과 같아짐 (Dean 승인, ko/release-notes/2026-08-20.mdx, CLAUDE.md)
