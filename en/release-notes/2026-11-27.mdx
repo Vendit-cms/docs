@@ -7,7 +7,7 @@ hidden: true
 
 ---
 
-> **Highlights**<br />"Verify your identity and see Naver guest details as they are."
+> **Highlights**<br />"Verify your identity and see Naver guest details as they are."<br />"Handle Onda login 2-step verification right in VCMS."
 
 ## New features
 
@@ -60,4 +60,27 @@ Starting November 26, Naver changed its guest privacy policy. Naver bookings now
   **Verification lasts only 24 hours**
 
   This follows Naver's policy, so the verification period cannot be extended. After 24 hours, a verification request is sent again to the notification contact.
+</Warning>
+
+---
+
+### Handle Onda login 2-step verification right in VCMS
+
+> For properties that connect Onda hotel or pension channels
+
+Starting November 27, Onda requires 2-step verification at login. You can verify right in VCMS for both Onda hotel plus (Device authentication) and Onda pension plus (2-step verification).
+
+When Onda asks for verification, VCMS pauses the connection for that channel account and sends a verification link by KakaoTalk to your property's notification contact. On the link, press 'Get verification code', then enter the code sent to the mobile phone registered to your Onda account. The connection resumes once you finish.
+
+**Learn more**
+
+- After you verify once, it is expected to last about 30 days for Onda hotel plus and about 14 days for Onda pension plus. When that time is up, the verification message is sent again in the same way. This period follows Onda's policy and may change later.
+- An Onda pension plus account that has never set up text-message verification enters the code twice. The first is to confirm the phone number and the second is for login. This is the normal process.
+- The verification text goes to the mobile number registered to your Onda account.
+- For details, see [How do I complete Onda login 2-step verification?](/en/faq/issue/onda-login-verification).
+
+<Warning>
+  **Onda pension plus limits how many verification texts it sends**
+
+  If you request verification texts several times in a day, Onda stops sending texts for about 24 hours. During that time you also cannot log in to the Onda site. The VCMS verification screen shows when you can request again, so try again after that time.
 </Warning>
