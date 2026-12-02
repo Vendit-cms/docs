@@ -202,6 +202,16 @@ Dean 이 창에 띄워주면 `python3 scripts/shoot_now.py en-vcloud-disconnect.
 - UI 언어는 브라우저 localStorage 다(2-1 절). 캡처 프로필은 2026-09-11 에 한국어로 돌려놨다. 영어로 찍을 땐 `en` 으로 바꾸고 끝나면 `ko` 로 되돌려라.
 - VENDIT HOTEL 의 기간 이름이 한국어 데이터다(`어린이날 전날 🇰🇷`, `여름 성수기 (8월)(평일)`). `en-period-list`, `en-period-rate-weighting`, `en-pkg-bulk-rate-plan-modal`, `en-pkg-period-weighting` 에 그대로 보인다. PR #42 때부터 이 상태다. 바꾸려면 Dean 이 이름을 바꾸고 다시 찍는다.
 
+### 백로그: 분석 도구 (2026-12-03)
+지금 상태(2026-12-03 01:51 KST 확인): `docs.json` `integrations` 에 Microsoft Clarity 만 있다(`zm8f1vbvq6`, 문서 전용 프로젝트, PR #120 로 배포). 구글 애널리틱스는 사이트에도, Clarity 통합에도 없다.
+Clarity 웹 설정(같은 날): 마스킹 편안함(VCMS 프로젝트 `xi0ml25b9j` 와 같게, Dean 결정), IP 차단은 회사와 Dean 집 주소 두 개를 두 프로젝트에 똑같이 걸었다(값은 공개 레포라 안 적는다. Clarity 설정 > IP 차단에서 본다). 팀은 Dean 과 VCMS 관리자 계정 둘뿐이고 추가 초대는 Dean 이 필요할 때 직접 한다.
+
+- **구글 애널리틱스 붙이기: 보류.** 회사에 숫자를 GA 로 모아 보는 규칙이 없고(Dean 12-03), 문서 사이트엔 전환 목표가 없어서 Clarity 대시보드로 충분하다고 판단했다. 두 도구를 같이 달면 세션 기준이 달라 숫자가 어긋난다.
+  - 다시 꺼낼 조건: 회사가 사이트 숫자를 GA 로 모으기로 하거나, 문서에서 가입이나 문의 같은 전환을 재야 할 때.
+  - 할 일: VCMS 의 GA 계정(vcms.io 속성은 이미 있음)에 문서용 웹 스트림이나 속성을 만들어 `G-` 측정 ID 를 받고, `docs.json` `integrations` 에 `"ga4": { "measurementId": "G-..." }` 한 줄. 머지 뒤 `curl -s https://docs.vcms.io/ko/... | grep G-` 로 실측. 그다음 Clarity 문서 프로젝트 설정 > Google Analytics 통합(구글 로그인 승인이라 Dean 이 누른다).
+- **Clarity 녹화 유입 확인**: 배포 직후엔 녹화 목록이 비어 있었다(시작하기 화면 "거의 완료"). 며칠 뒤 녹화와 대시보드가 차는지 본다. 비어 있으면 광고 차단, IP 차단(우리 방문은 빠진다), `integrations.clarity` 반영 순으로 본다.
+- 집 IP 는 가정용이라 바뀔 수 있다. 녹화에 Dean 방문이 보이면 IP 를 다시 재서 두 프로젝트 IP 차단을 고친다.
+
 ---
 
 ## 4. 도구
