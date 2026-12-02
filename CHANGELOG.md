@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-01
+- 영어판에 온다 로그인 2단계 인증 추가: 11-27 릴리스 노트 절과 FAQ 페이지 신규, 영어 메뉴 등록. 한국어 #117, #118 을 따라잡음, 용어 검사 term_coverage 실패 3건 해소 (en/release-notes/2026-11-27.mdx, en/faq/issue/onda-login-verification.mdx, docs.json)
+
 ## 2026-11-29
 - 한국어 채널 동기화와 상품 삭제 페이지에 영어판과 같은 위치로 한국어 그림 1장씩 추가, 레포에 남아 있던 원본 재사용 (ko/distributions/channel-sync.mdx, ko/inventory-rate/package-stay.mdx)
 
