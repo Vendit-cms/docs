@@ -1,33 +1,32 @@
 ---
-title: "How do I complete Onda login 2-step verification?"
-description: "Onda now requires 2-step verification at login. Here is how to verify your Onda hotel plus and Onda pension plus accounts right in VCMS and keep the connection running."
-hidden: true
+title: "How do I complete Onda sign-in 2-step verification?"
+description: "Onda now requires 2-step verification at sign in. Learn how to verify your Onda Hotel Plus and Onda Pension Plus accounts directly in VCMS and keep your integration running."
 ---
 
-> Starting November 27, 2026, Onda requires 2-step verification at login. You can verify right in VCMS for both Onda hotel plus (Device authentication) and Onda pension plus (2-step verification).
+> Onda has required 2-step verification at sign in since November 27, 2026. You can verify both Onda Hotel Plus (device authentication) and Onda Pension Plus (2-step verification) directly in VCMS.
 
 ## How to verify
 
-When Onda asks for verification, VCMS pauses the connection for that channel account and sends a verification link by KakaoTalk to your property's notification contact.
+When Onda asks for verification, VCMS pauses the integration for that channel account. It then sends a verification link by KakaoTalk message to the property's notification contact.
 
-1. Open the verification link from the notification.
-2. Press 'Get verification code', then enter the code sent to the mobile phone registered to your Onda account.
-3. When verification is done, the connection resumes.
-
-<Info>
-  **Verification lasts for a set period**
-
-  After you verify once, it is expected to last about 30 days for Onda hotel plus and about 14 days for Onda pension plus. When that time is up, the verification message is sent again in the same way. This period follows Onda's policy and may change later.
-</Info>
-
-## Onda pension plus may ask for the code twice
+1. Open the verification link you received by KakaoTalk.
+2. Select 'Get verification code', then enter the code sent to the phone registered to your Onda account.
+3. When verification is done, the integration starts again.
 
 <Info>
-  An Onda pension plus account that has never set up text-message verification enters the code twice. The first is to confirm the phone number and the second is for login. Verifying directly on the Onda pension site works the same way, with two entries, so this is normal. An account that already has text-message verification set up enters the code only once the next time verification is needed. The verification text goes to the mobile number registered to your Onda account.
+  **Verification stays valid for a set period**
+
+  After you verify once, it is expected to stay valid for about 30 days on Onda Hotel Plus and about 14 days on Onda Pension Plus. After that, you get a verification KakaoTalk message again, and you verify the same way. The period follows Onda's policy, so it may change later.
 </Info>
 
-## Onda pension plus limits how many verification texts it sends
+## Onda Pension Plus may ask you to enter the code twice
+
+<Info>
+  If an Onda Pension Plus account has never set up text message verification, you enter a verification code twice. The first is to confirm your phone number. The second is for sign in. The same two-step process applies when you verify on the Onda Pension Plus site yourself, so this is normal. If an account has already set up text message verification, you enter the code only once the next time verification is needed. The verification text goes to the phone number registered to your Onda account.
+</Info>
+
+## Onda Pension Plus limits verification texts
 
 <Warning>
-  If you request verification texts several times in a day, Onda pension plus stops sending texts for about 24 hours. During that time you also cannot log in to the Onda site. The VCMS verification screen then shows: "You have reached the sending limit, so a code can't be sent right now. Request again in N hours." Try again after the time shown.
+  On Onda Pension Plus, if you request verification texts several times in one day, Onda stops sending texts for about 24 hours. During that time, you also cannot sign in to the Onda site. When this happens, the VCMS verification screen shows 'You have passed the sending limit, so you cannot get a verification code right now. Request again in N hours.' Retry after the time shown has passed.
 </Warning>

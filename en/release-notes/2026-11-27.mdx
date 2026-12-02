@@ -2,22 +2,21 @@
 title: "Nov 27, 2026"
 description: "Hello from VENDIT. Here is what changed in VCMS in the fourth week of November."
 tag: "NEW"
-hidden: true
 ---
 
 ---
 
-> **Highlights**<br />"Verify your identity and see Naver guest details as they are."<br />"Handle Onda login 2-step verification right in VCMS."
+> **Highlights**<br />"Verify your identity and see Naver Guest information as it is."<br />"Do Onda Sign in 2-step verification right in VCMS."
 
 ## New features
 
-### Verify Naver guest details with identity verification
+### Check Naver Guest information with identity verification
 
-> For properties that connect Naver
+> For properties that connect the Naver channel
 
-Starting November 26, Naver changed its guest privacy policy. Naver bookings now arrive with the guest name, phone number and email masked. To see the original details, the person the Naver ID is registered to must verify with their own mobile phone.
+Naver changed its guest privacy policy on Nov 26. Naver bookings now come in with the Guest name, Phone number, and Email masked. To see the original information, the Naver ID holder must verify their identity with their mobile phone.
 
-**We added a way to verify right in VCMS.** When verification is needed, a verification link is sent to your property's notification contact. On the link, choose the carrier, enter the mobile number of the person the Naver ID is registered to, then enter the code sent by text message.
+**We added a way to verify right in VCMS.** When verification is needed, a verification link is sent to the property's Notification contacts. On the link, select the carrier, enter the mobile phone number of the Naver ID holder, and then enter the verification code you get by text message.
 
 `KakaoTalk notification message`
 
@@ -45,42 +44,42 @@ Starting November 26, Naver changed its guest privacy policy. Naver bookings now
 
 **Learn more**
 
-- Once you verify, bookings that arrive afterward show the original details. Bookings that were saved masked are filled in with the original name and contact when they are loaded again.
-- A booking that has been confirmed as normal is not masked again, even if verification lapses.
-- The phone used to verify must belong to the person the Naver ID is registered to. A number that belongs to someone else will not verify.
-- Naver does not support verification for shared IDs, such as a team ID used by people other than the registered holder. In that case, register the holder's own personal ID as an operator in Naver Smart Place, then reconnect your VCMS channel account with that ID.
+- After you verify, bookings that come in later show the original information. Bookings that were saved with masked information are also filled in with the original name and contact details when they are retrieved again.
+- A booking that was confirmed as normal once is not masked again, even if verification expires.
+- The mobile phone you use must belong to the Naver ID holder. Verification fails with another person's number.
+- Naver does not support verification for IDs that are shared by people other than the holder, such as group IDs. In this case, register the holder's own personal ID as a manager in Naver Smart Place, and then reconnect the VCMS channel account with that ID.
 
 <Info>
-  **The connection keeps running without verification**
+  **Your connection continues without verification**
 
-  Your account is not locked and the connection does not stop if you skip verification. Booking, inventory and rate sync carry on as before. Only the guest name and contact arrive masked.
+  If you do not verify, your account is not locked and the connection does not stop. The connection for Bookings, Inventory, and Rates continues. Only the Guest name and contact details come in masked.
 </Info>
 
 <Warning>
   **Verification lasts only 24 hours**
 
-  This follows Naver's policy, so the verification period cannot be extended. After 24 hours, a verification request is sent again to the notification contact.
+  This limit comes from Naver policy, so the verification period cannot be extended. After 24 hours, a verification request notification is sent to the Notification contacts again.
 </Warning>
 
 ---
 
-### Handle Onda login 2-step verification right in VCMS
+### Do Onda Sign in 2-step verification right in VCMS
 
-> For properties that connect Onda hotel or pension channels
+> For properties that connect the Onda Hotel Plus or Onda Pension Plus channel
 
-Starting November 27, Onda requires 2-step verification at login. You can verify right in VCMS for both Onda hotel plus (Device authentication) and Onda pension plus (2-step verification).
+Onda made Sign in 2-step verification mandatory on Nov 27. For both Onda Hotel Plus (device authentication) and Onda Pension Plus (2-step verification), you can verify right in VCMS.
 
-When Onda asks for verification, VCMS pauses the connection for that channel account and sends a verification link by KakaoTalk to your property's notification contact. On the link, press 'Get verification code', then enter the code sent to the mobile phone registered to your Onda account. The connection resumes once you finish.
+When Onda requires verification, VCMS pauses the connection for that channel account and sends a KakaoTalk notification with a verification link to the property's Notification contacts. On the link, select 'Get verification code' and enter the code sent to the mobile phone registered to your Onda account. The connection then starts again.
 
 **Learn more**
 
-- After you verify once, it is expected to last about 30 days for Onda hotel plus and about 14 days for Onda pension plus. When that time is up, the verification message is sent again in the same way. This period follows Onda's policy and may change later.
-- An Onda pension plus account that has never set up text-message verification enters the code twice. The first is to confirm the phone number and the second is for login. This is the normal process.
-- The verification text goes to the mobile number registered to your Onda account.
-- For details, see [How do I complete Onda login 2-step verification?](/en/faq/issue/onda-login-verification).
+- After you verify once, verification is expected to last about 30 days for Onda Hotel Plus and about 14 days for Onda Pension Plus. When the period ends, the verification KakaoTalk notification is sent again in the same way. The period follows Onda policy, so it may change later.
+- If an Onda Pension Plus account has never set up text message verification, you enter a verification code twice. The first is to confirm the mobile phone number, and the second is for Sign in. This is the normal process.
+- The verification text message is sent to the mobile phone number registered to your Onda account.
+- For details, see [How do I do Onda Sign in 2-step verification?](/en/faq/issue/onda-login-verification).
 
 <Warning>
-  **Onda pension plus limits how many verification texts it sends**
+  **Onda Pension Plus limits verification text messages**
 
-  If you request verification texts several times in a day, Onda stops sending texts for about 24 hours. During that time you also cannot log in to the Onda site. The VCMS verification screen shows when you can request again, so try again after that time.
+  If you request verification text messages several times in one day, Onda does not send text messages for about 24 hours. During that time, you also cannot sign in to the Onda site. The VCMS verification screen shows when you can request again, so try again after that time.
 </Warning>
