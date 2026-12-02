@@ -12,6 +12,11 @@
     "dark": "/logo/Logo-light.svg"
   },
   "favicon": "/logo/favicon.svg",
+  "integrations": {
+    "clarity": {
+      "projectId": "zm8f1vbvq6"
+    }
+  },
   "navigation": {
     "languages": [
       {
