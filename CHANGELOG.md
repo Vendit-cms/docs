@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-03
+- 인계 문서에 분석 도구 백로그 추가: 구글 애널리틱스 보류 사유와 다시 꺼낼 조건, Clarity 웹 설정 현황 (HANDOFF.md)
+
 ## 2026-12-01
 - 영어판에 온다 로그인 2단계 인증 추가: 11-27 릴리스 노트 절과 FAQ 페이지 신규, 영어 메뉴 등록. 한국어 #117, #118 을 따라잡음, 용어 검사 term_coverage 실패 3건 해소 (en/release-notes/2026-11-27.mdx, en/faq/issue/onda-login-verification.mdx, docs.json)
 - 문서 사이트(docs.vcms.io)에 Microsoft Clarity 연결, 클래리티 프로젝트 `zm8f1vbvq6`(회사 단체계정, 문서 전용) (docs.json)
