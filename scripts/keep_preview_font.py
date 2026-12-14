@@ -18,7 +18,9 @@ path = next((a for a in sys.argv[1:] if not a.startswith("--")), "docs.json")
 with open(path, encoding="utf-8") as f:
     config = json.load(f)
 
-if ((config.get("thumbnails") or {}).get("fonts") or {}).get("family") == FAMILY:
+fonts = (config.get("thumbnails") or {}).get("fonts") or {}
+# A "source" file wins over the family name in Mintlify, so it must be gone too.
+if fonts.get("family") == FAMILY and not fonts.get("source"):
     print("preview font: ok")
     sys.exit(0)
 
@@ -28,8 +30,7 @@ if "--check" in sys.argv:
 
 thumbnails = config["thumbnails"] = config.get("thumbnails") or {}
 thumbnails.setdefault("appearance", "dark")  # part of the block that was removed
-thumbnails["fonts"] = thumbnails.get("fonts") or {}
-thumbnails["fonts"]["family"] = FAMILY
+thumbnails["fonts"] = {"family": FAMILY}
 with open(path, "w", encoding="utf-8") as f:
     f.write(json.dumps(config, indent=2, ensure_ascii=False) + "\n")
 print("preview font: restored")
