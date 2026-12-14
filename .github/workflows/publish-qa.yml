@@ -1,0 +1,28 @@
+name: publish-qa
+
+# Designers and PMs publish straight to main from the web editor, so this runs on every push.
+# It cannot stop a publish. It turns the commit red right after one that broke the site.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      MINTLIFY_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pages and docs.json build
+        run: npx --yes mint@4.3.76 validate
+      - name: No broken links or missing images
+        if: ${{ !cancelled() }}  # report both, even when the build step failed
+        run: npx --yes mint@4.3.76 broken-links

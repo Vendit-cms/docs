@@ -1,6 +1,8 @@
 # CHANGELOG
 
 ## 2026-12-14
+- main 게시마다 페이지 빌드와 깨진 링크, 빠진 그림을 검사 (.github/workflows/publish-qa.yml)
+- 라이브에서 깨져 있던 그림 9장 복구: 영어 야놀자 4장(한국어 원본을 영어 이름으로 복사), 한국어 FAQ 5장(그림 경로만 실제 파일명에 맞춤) (images/yanolja-2fa-*, ko/faq/inventory-rate/channel-inventory-rate-setting.mdx)
 - 미리보기 글꼴 복구 장치가 다른 글꼴로 바뀐 경우도 되돌리게 함 (scripts/keep_preview_font.py)
 - 링크 미리보기 한글 글꼴 설정이 docs.json 에서 빠지면 main push 때 자동으로 되살리는 장치 추가. 2026-10-29 웹 편집기 게시 때 설정이 지워진 일이 있었음 (.github/workflows/keep-preview-font.yml, scripts/keep_preview_font.py, .claude/verify.json)
 
