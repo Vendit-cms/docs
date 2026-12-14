@@ -1,0 +1,38 @@
+name: keep-preview-font
+
+# The web editor pushes straight to main, so a pull_request check would never see it.
+on:
+  push:
+    branches: [main]
+    paths: [docs.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keep-preview-font
+  cancel-in-progress: false
+
+jobs:
+  restore:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore and publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # main can move while this runs (web editor), so re-check the latest one on every try.
+          for try in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 scripts/keep_preview_font.py
+            git diff --quiet -- docs.json && exit 0
+            git commit -q -m "fix: restore link preview font in docs.json" -- docs.json
+            git push -q origin HEAD:main && exit 0
+          done
+          echo "could not publish the restored setting"
+          exit 1
