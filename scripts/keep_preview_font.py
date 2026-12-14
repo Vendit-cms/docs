@@ -14,7 +14,7 @@ path = next((a for a in sys.argv[1:] if not a.startswith("--")), "docs.json")
 with open(path, encoding="utf-8") as f:
     config = json.load(f)
 
-if config.get("thumbnails", {}).get("fonts", {}).get("family"):
+if ((config.get("thumbnails") or {}).get("fonts") or {}).get("family"):
     print("preview font: ok")
     sys.exit(0)
 
@@ -22,9 +22,10 @@ if "--check" in sys.argv:
     print("preview font: MISSING in " + path)
     sys.exit(1)
 
-thumbnails = config.setdefault("thumbnails", {})
-thumbnails.setdefault("appearance", "dark")
-thumbnails.setdefault("fonts", {})["family"] = "Noto Sans KR"
+thumbnails = config["thumbnails"] = config.get("thumbnails") or {}
+thumbnails.setdefault("appearance", "dark")  # part of the block that was removed
+thumbnails["fonts"] = thumbnails.get("fonts") or {}
+thumbnails["fonts"]["family"] = "Noto Sans KR"
 with open(path, "w", encoding="utf-8") as f:
     f.write(json.dumps(config, indent=2, ensure_ascii=False) + "\n")
 print("preview font: restored")
