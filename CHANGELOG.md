@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-14
+- 링크 미리보기 한글 글꼴 설정이 docs.json 에서 빠지면 main push 때 자동으로 되살리는 장치 추가. 2026-10-29 웹 편집기 게시 때 설정이 지워진 일이 있었음 (.github/workflows/keep-preview-font.yml, scripts/keep_preview_font.py, .claude/verify.json)
+
 ## 2026-12-03
 - 인계 문서에 분석 도구 백로그 추가: 구글 애널리틱스 보류 사유와 다시 꺼낼 조건, Clarity 웹 설정 현황 (HANDOFF.md)
 

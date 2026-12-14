@@ -1,0 +1,31 @@
+name: keep-preview-font
+
+# The web editor pushes straight to main, so a pull_request check would never see it.
+on:
+  push:
+    branches: [main]
+    paths: [docs.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keep-preview-font
+  cancel-in-progress: false
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/keep_preview_font.py
+      - name: Commit if restored
+        run: |
+          git diff --quiet -- docs.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "fix: restore link preview font in docs.json" -- docs.json
+          git pull --rebase
+          git push
