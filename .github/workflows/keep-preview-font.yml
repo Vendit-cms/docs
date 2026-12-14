@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: keep-preview-font
+  group: keep-preview-font-${{ github.ref }}  # a run on another branch must not drop a queued main run
   cancel-in-progress: false
 
 jobs:
