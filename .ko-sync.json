@@ -1,10 +1,10 @@
 {
-  "ko_commit": "00a7aa03b2af1a5a967c39fcfff51b549736f4cb",
-  "from": "0ecfbc77b63a7b63f0f6c802370cbf9ac4278a2e",
+  "ko_commit": "c39eabd7d6afdc640237a27c5abcdab71e2c613c",
+  "from": "00a7aa03b2af1a5a967c39fcfff51b549736f4cb",
   "engine": 4,
-  "synced_at": "2026-12-08T19:12:10+09:00",
+  "synced_at": "2026-12-21T13:33:41+09:00",
   "pages": {
-    "ko/reference/terms-conditions.mdx": "a6269d3b53e4529a5ce3775811c34982cccd8fdd"
+    "ko/faq/inventory-rate/channel-inventory-rate-setting.mdx": "6489202426a38eb73b5cf2ffffa13f85feff7f09"
   },
   "note": "English matches Korean as of ko_commit, plus the listed pages at the listed Korean blobs. Written by vcms-i18n scripts/docs_sync.py."
 }
